@@ -16,6 +16,7 @@ import Login from './pages/Login';
 import NotFound from './pages/NotFound';
 import ProtectedRoute from './components/ProtectedRoute';
 import { SpeedInsights } from "@vercel/speed-insights/react"
+import { Analytics } from '@vercel/analytics/react';
 
 function AnimatedRoutes() {
   const location = useLocation();
@@ -45,6 +46,7 @@ export default function App() {
         <Footer />
         <WhatsAppButton />
         <SpeedInsights />
+        <Analytics />
       </AuthProvider>
     </BrowserRouter>
   );
